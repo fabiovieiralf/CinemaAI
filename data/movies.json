@@ -1,0 +1,42 @@
+[
+    {
+        "id": "M101",
+        "title": "Beyond Earth",
+        "genre": "Sci-fi",
+        "showtime": "16:00",
+        "price": 10.00,
+        "available_seats": 25
+    },
+    {
+        "id": "M102",
+        "title": "The Last Mission",
+        "genre": "Action",
+        "showtime": "18:00",
+        "price": 12.00,
+        "available_seats": 15
+    },
+    {
+        "id": "M103",
+        "title": "Summer Days",
+        "genre": "Comedy",
+        "showtime": "19:00",
+        "price": 12.00,
+        "available_seats": 30
+    },
+    {
+        "id": "M104",
+        "title": "Dark Forest",
+        "genre": "Horror",
+        "showtime": "21:00",
+        "price": 14.00,
+        "available_seats": 8
+    },
+    {
+        "id": "M105",
+        "title": "Ocean Adventure",
+        "genre": "Animation",
+        "showtime": "14:00",
+        "price": 8.00,
+        "available_seats": 0
+    }
+]

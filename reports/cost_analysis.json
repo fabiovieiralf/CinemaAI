@@ -1,0 +1,12 @@
+{
+  "requests": 16,
+  "requests_using_model": 10,
+  "total_input_tokens": 11544,
+  "total_output_tokens": 558,
+  "average_input_tokens_active": 1154.4,
+  "average_output_tokens_active": 55.8,
+  "average_seconds_active": 2.3,
+  "maximum_observed_tokens": 1537,
+  "maximum_observed_seconds": 3.71,
+  "local_api_cost_usd": 0.0
+}

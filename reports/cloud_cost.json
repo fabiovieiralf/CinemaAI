@@ -1,0 +1,16 @@
+{
+    "model": "GPT-4.1 mini",
+    "pricing_checked": "2026-12-01",
+    "source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
+    "input_price_per_million": 0.40,
+    "output_price_per_million": 1.60,
+    "average_input_tokens": 1154.4,
+    "average_output_tokens": 55.8,
+    "estimated_cost_per_request": 0.00055104,
+    "estimated_cost_per_1000_requests": 0.55104,
+    "configured_token_budget": 16000,
+    "maximum_model_turns": 8,
+    "budget_based_cost_upper_estimate": 0.0256,
+    "local_api_cost": 0.0,
+    "limitations": "Hypothetical comparison using local chat token counts. Model is marked deprecated. Excludes embeddings, electricity and hardware costs."
+}
